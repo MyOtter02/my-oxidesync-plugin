@@ -6,13 +6,13 @@ Declarative [Oxidesync](https://github.com/WonderWeasel01/oxidesync) plugin. It 
 
 ## Install
 
-Settings → Extensions → Install from author URL:
+Oxidesync installs this from the Extensions marketplace after a link is merged into `plugins/community.json`. The link points at the raw manifest:
 
 ```text
 https://raw.githubusercontent.com/MyOtter02/my-oxidesync-plugin/main/plugin.json
 ```
 
-The repository must be **public**, and this file must be on the `main` branch. Confirm the third-party warning, then enable the plugin.
+The repository must stay **public** on `main`. In the app: **Settings → Extensions → Marketplace → Install**, then confirm the third-party warning.
 
 ## What it unlocks
 
@@ -37,7 +37,7 @@ https://cinesrc.st/embed/tv/{id}?s={season}&e={episode}
 ## Test
 
 1. Open the raw `plugin.json` URL in a browser. It must show JSON, not a GitHub page and not a 404.
-2. Install and enable it in Oxidesync.
+2. Install it from the Extensions marketplace and enable it.
 3. Open a movie (for example TMDB `550`) and press **Play**.
 4. Open a series episode and press **Play**. The iframe URL should contain `s` and `e`.
 5. In a watch room, add a title from the catalog.
