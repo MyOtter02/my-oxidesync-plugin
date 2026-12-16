@@ -1,0 +1,18 @@
+{
+  "id": "cinesrc",
+  "name": "CineSrc",
+  "version": "1.0.0",
+  "description": "Optional CineSrc embeds for movies and series.",
+  "author": "MyOtter02",
+  "icon": "https://raw.githubusercontent.com/MyOtter02/my-oxidesync-plugin/main/icon.png",
+  "headerBg": "https://raw.githubusercontent.com/MyOtter02/my-oxidesync-plugin/main/header.png",
+  "homepage": "https://cinesrc.st",
+  "repository": "https://github.com/MyOtter02/my-oxidesync-plugin",
+  "license": "MIT",
+  "capabilities": ["play", "tv-proxy", "party-share"],
+  "permissions": ["resolve-https", "embed-frame"],
+  "resolve": {
+    "movie": "https://cinesrc.st/embed/movie/{id}?autoplay=true&controls=true&autonext=false&autoskip=true",
+    "tv": "https://cinesrc.st/embed/tv/{id}?s={season}&e={episode}&autoplay=true&controls=true&autonext=false&autoskip=true"
+  }
+}
